@@ -1,13 +1,30 @@
 # ReleaseTrackerHelper
 AI-powered release tracker: owner, Jira card, repo/PRs, release and overview for every feature. Taller CVS Hackathon 2026 PoC (mock data).
 
-## Getting started
+## What it is
+
+A static web app that answers "who built feature X, when did it ship, which Jira card and PRs?" in seconds instead of searching Jira, Git and chats. It reads the feature index (`data/features.json`), the traceability report (`data/gaps.json`) and the mock releases at build time; there is no backend, no runtime fetch and no authentication. This is a proof of concept on fictional data: the Jira key is shown as a link but Jira is not connected.
+
+Pages (hash routes, so they work on any static host, from any subpath, with no server rewrites):
+
+- `#/` **Search**: one box that filters features as you type by title, Jira key, person (owner or contributor, name or handle), repo or release version. Every word must match; an exact Jira key is listed first. The query is kept in the URL (`#/?q=…`), so Back from a feature restores the results.
+- `#/feature/PP-107` **Feature page**: owner and top contributors, Jira key, status, epic, AI overview, repos, PRs (state, merge date, `linkedBy` rules), releases and first and last activity. A story with no code says so explicitly; an unknown key shows a "feature not found" page.
+- `#/releases` **Releases**: every release grouped by month, newest first, with the features it shipped and a count of PRs not linked to any feature.
+- `#/gaps` **Gaps**: counts per gap type from `gaps.json`, a table of every gap and a separate info section.
+
+All dates are shown in UTC. The search (`src/lib/search.ts`) and timeline grouping (`src/lib/releases.ts`) are pure functions covered by `npm test`.
+
+## Run the app
 
 ```bash
 npm install
-npm run dev            # Vite dev server with a placeholder page
-npm run build          # type-check and build to dist/
+npm run dev            # Vite dev server at http://localhost:5173
+npm run build          # type-check and build the static site to dist/
+npm run preview        # serve dist/ locally
+npm test               # vitest: linking logic, search and releases timeline
 ```
+
+`dist/` uses relative asset paths, so it can be copied to any folder of any static file server (for example `https://example.org/tools/tracker/`) and every route opens directly or on reload.
 
 ## Mock data
 
