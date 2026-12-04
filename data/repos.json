@@ -1,0 +1,23 @@
+[
+  {
+    "name": "portal-web",
+    "description": "Patient-facing web app of the Pharmacy Portal (React).",
+    "team": "Web",
+    "defaultBranch": "main",
+    "language": "TypeScript"
+  },
+  {
+    "name": "portal-api",
+    "description": "REST API behind the Pharmacy Portal: prescriptions, stores, insurance and orders.",
+    "team": "API",
+    "defaultBranch": "main",
+    "language": "TypeScript"
+  },
+  {
+    "name": "notifications-service",
+    "description": "Sends refill reminders and order updates by e-mail, SMS and push.",
+    "team": "Notifications",
+    "defaultBranch": "main",
+    "language": "Go"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "handle": "tbrightwater",
+    "name": "Talia Brightwater",
+    "team": "Product",
+    "role": "Product Manager"
+  },
+  {
+    "handle": "ovale",
+    "name": "Orrin Vale",
+    "team": "Product",
+    "role": "Product Owner"
+  },
+  {
+    "handle": "kmoonfield",
+    "name": "Kesia Moonfield",
+    "team": "Web",
+    "role": "Frontend Engineer"
+  },
+  {
+    "handle": "dpenhallow",
+    "name": "Davo Penhallow",
+    "team": "Web",
+    "role": "Frontend Engineer"
+  },
+  {
+    "handle": "lashgrove",
+    "name": "Lumi Ashgrove",
+    "team": "Web",
+    "role": "Frontend Lead"
+  },
+  {
+    "handle": "btollister",
+    "name": "Bram Tollister",
+    "team": "API",
+    "role": "Backend Lead"
+  },
+  {
+    "handle": "nquenby",
+    "name": "Nadia Quenby",
+    "team": "API",
+    "role": "Backend Engineer"
+  },
+  {
+    "handle": "ofarrowdale",
+    "name": "Ozzie Farrowdale",
+    "team": "API",
+    "role": "Backend Engineer"
+  },
+  {
+    "handle": "sglimmerton",
+    "name": "Sefa Glimmerton",
+    "team": "Notifications",
+    "role": "Platform Engineer"
+  },
+  {
+    "handle": "rhallowmere",
+    "name": "Rook Hallowmere",
+    "team": "Notifications",
+    "role": "Platform Engineer"
+  }
+]
