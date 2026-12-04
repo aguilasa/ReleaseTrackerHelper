@@ -1,0 +1,594 @@
+[
+  {
+    "key": "PP-101",
+    "type": "Epic",
+    "summary": "Prescription refills",
+    "description": "Let patients request refills of active prescriptions online and see their status.",
+    "status": "Done",
+    "assignee": "ovale",
+    "reporter": "tbrightwater",
+    "epicKey": null,
+    "labels": [
+      "refills"
+    ],
+    "components": [
+      "API",
+      "Notifications",
+      "Web"
+    ],
+    "created": "2024-12-30T08:39:00.000Z",
+    "resolved": "2025-04-13T08:47:00.000Z"
+  },
+  {
+    "key": "PP-102",
+    "type": "Epic",
+    "summary": "Refill reminders and notifications",
+    "description": "Remind patients before a prescription runs out, by e-mail, SMS or push.",
+    "status": "In Progress",
+    "assignee": "ovale",
+    "reporter": "ovale",
+    "epicKey": null,
+    "labels": [
+      "reminders",
+      "notifications"
+    ],
+    "components": [
+      "API",
+      "Notifications",
+      "Web"
+    ],
+    "created": "2025-02-24T09:54:00.000Z",
+    "resolved": null
+  },
+  {
+    "key": "PP-103",
+    "type": "Epic",
+    "summary": "Pharmacy store locator",
+    "description": "Help patients find a nearby pharmacy, its opening hours and services.",
+    "status": "Done",
+    "assignee": "tbrightwater",
+    "reporter": "ovale",
+    "epicKey": null,
+    "labels": [
+      "locator"
+    ],
+    "components": [
+      "API",
+      "Web"
+    ],
+    "created": "2025-04-14T12:07:00.000Z",
+    "resolved": "2025-07-12T10:46:00.000Z"
+  },
+  {
+    "key": "PP-104",
+    "type": "Epic",
+    "summary": "Insurance card management",
+    "description": "Store and validate the patient's insurance card so checkout shows the right copay.",
+    "status": "In Progress",
+    "assignee": "ovale",
+    "reporter": "ovale",
+    "epicKey": null,
+    "labels": [
+      "insurance"
+    ],
+    "components": [
+      "API",
+      "Web"
+    ],
+    "created": "2025-06-17T08:41:00.000Z",
+    "resolved": null
+  },
+  {
+    "key": "PP-105",
+    "type": "Epic",
+    "summary": "Order tracking and delivery",
+    "description": "Show the status of an order from pharmacy to doorstep and notify on each step.",
+    "status": "In Progress",
+    "assignee": "tbrightwater",
+    "reporter": "ovale",
+    "epicKey": null,
+    "labels": [
+      "orders",
+      "delivery"
+    ],
+    "components": [
+      "API",
+      "Notifications",
+      "Web"
+    ],
+    "created": "2025-08-14T09:20:00.000Z",
+    "resolved": null
+  },
+  {
+    "key": "PP-106",
+    "type": "Epic",
+    "summary": "Account and accessibility",
+    "description": "Profile, caregiver access and accessibility improvements across the portal.",
+    "status": "In Progress",
+    "assignee": "ovale",
+    "reporter": "tbrightwater",
+    "epicKey": null,
+    "labels": [
+      "account",
+      "a11y"
+    ],
+    "components": [
+      "API",
+      "Notifications",
+      "Web"
+    ],
+    "created": "2025-09-18T16:38:00.000Z",
+    "resolved": null
+  },
+  {
+    "key": "PP-107",
+    "type": "Story",
+    "summary": "Refill request form",
+    "description": "As a patient, I want to request a refill from my prescription list so that I don't have to call the pharmacy.",
+    "status": "Done",
+    "assignee": "dpenhallow",
+    "reporter": "ovale",
+    "epicKey": "PP-101",
+    "labels": [
+      "refills"
+    ],
+    "components": [
+      "Web",
+      "API",
+      "Notifications"
+    ],
+    "created": "2025-01-06T08:39:00.000Z",
+    "resolved": "2025-01-31T18:17:00.000Z"
+  },
+  {
+    "key": "PP-108",
+    "type": "Story",
+    "summary": "Refill status timeline",
+    "description": "As a patient, I want to see where my refill is (received, filling, ready) so that I know when to pick it up.",
+    "status": "Done",
+    "assignee": "sglimmerton",
+    "reporter": "ovale",
+    "epicKey": "PP-101",
+    "labels": [
+      "refills"
+    ],
+    "components": [
+      "Notifications",
+      "Web",
+      "API"
+    ],
+    "created": "2025-01-30T10:13:00.000Z",
+    "resolved": "2025-02-18T12:14:00.000Z"
+  },
+  {
+    "key": "PP-109",
+    "type": "Story",
+    "summary": "Block refills with no remaining authorizations",
+    "description": "As a pharmacist, I want refill requests without remaining authorizations rejected with a clear message.",
+    "status": "Done",
+    "assignee": "ofarrowdale",
+    "reporter": "tbrightwater",
+    "epicKey": "PP-101",
+    "labels": [
+      "refills",
+      "validation"
+    ],
+    "components": [
+      "API",
+      "Notifications"
+    ],
+    "created": "2025-02-11T09:32:00.000Z",
+    "resolved": "2025-03-10T19:20:00.000Z"
+  },
+  {
+    "key": "PP-110",
+    "type": "Story",
+    "summary": "Refill FAQ copy review",
+    "description": "As a patient, I want the refill FAQ to use plain language. Copy was updated in the CMS by the content team.",
+    "status": "Done",
+    "assignee": "dpenhallow",
+    "reporter": "ovale",
+    "epicKey": "PP-101",
+    "labels": [
+      "refills",
+      "content"
+    ],
+    "components": [
+      "Web"
+    ],
+    "created": "2025-04-01T08:47:00.000Z",
+    "resolved": "2025-04-11T08:47:00.000Z"
+  },
+  {
+    "key": "PP-111",
+    "type": "Story",
+    "summary": "Refill reminder banner",
+    "description": "As a patient, I want a banner on the dashboard when a prescription is due for refill within 7 days.",
+    "status": "Done",
+    "assignee": "rhallowmere",
+    "reporter": "ovale",
+    "epicKey": "PP-102",
+    "labels": [
+      "reminders"
+    ],
+    "components": [
+      "Notifications",
+      "Web"
+    ],
+    "created": "2025-03-04T09:54:00.000Z",
+    "resolved": "2025-03-27T18:16:00.000Z"
+  },
+  {
+    "key": "PP-112",
+    "type": "Story",
+    "summary": "SMS reminder channel",
+    "description": "As a patient, I want to receive refill reminders by SMS so that I see them even when I'm not online.",
+    "status": "Done",
+    "assignee": "rhallowmere",
+    "reporter": "tbrightwater",
+    "epicKey": "PP-102",
+    "labels": [
+      "reminders",
+      "sms"
+    ],
+    "components": [
+      "Notifications",
+      "API"
+    ],
+    "created": "2025-03-19T09:29:00.000Z",
+    "resolved": "2025-04-12T22:11:00.000Z"
+  },
+  {
+    "key": "PP-113",
+    "type": "Story",
+    "summary": "Reminder preferences page",
+    "description": "As a patient, I want to choose reminder channels and quiet hours so that reminders don't bother me at night.",
+    "status": "Done",
+    "assignee": "rhallowmere",
+    "reporter": "ovale",
+    "epicKey": "PP-102",
+    "labels": [
+      "reminders",
+      "settings"
+    ],
+    "components": [
+      "Notifications",
+      "Web",
+      "API"
+    ],
+    "created": "2025-04-12T11:01:00.000Z",
+    "resolved": "2025-05-04T17:18:00.000Z"
+  },
+  {
+    "key": "PP-114",
+    "type": "Story",
+    "summary": "Push notifications for the mobile web app",
+    "description": "As a patient, I want push notifications on my phone's home-screen app for refill reminders.",
+    "status": "To Do",
+    "assignee": null,
+    "reporter": "ovale",
+    "epicKey": "PP-102",
+    "labels": [
+      "reminders",
+      "push"
+    ],
+    "components": [
+      "Notifications"
+    ],
+    "created": "2025-05-11T14:34:00.000Z",
+    "resolved": null
+  },
+  {
+    "key": "PP-115",
+    "type": "Story",
+    "summary": "Store search by postcode",
+    "description": "As a patient, I want to search pharmacies by postcode so that I find one close to home.",
+    "status": "Done",
+    "assignee": "kmoonfield",
+    "reporter": "ovale",
+    "epicKey": "PP-103",
+    "labels": [
+      "locator",
+      "search"
+    ],
+    "components": [
+      "Web",
+      "API"
+    ],
+    "created": "2025-04-20T12:07:00.000Z",
+    "resolved": "2025-05-25T18:39:00.000Z"
+  },
+  {
+    "key": "PP-116",
+    "type": "Story",
+    "summary": "Store opening hours and holidays",
+    "description": "As a patient, I want to see a store's opening hours, including holiday hours, before I go.",
+    "status": "Done",
+    "assignee": "ofarrowdale",
+    "reporter": "tbrightwater",
+    "epicKey": "PP-103",
+    "labels": [
+      "locator"
+    ],
+    "components": [
+      "API",
+      "Web"
+    ],
+    "created": "2025-05-13T14:10:00.000Z",
+    "resolved": "2025-06-12T20:20:00.000Z"
+  },
+  {
+    "key": "PP-117",
+    "type": "Story",
+    "summary": "Filter stores by service",
+    "description": "As a patient, I want to filter stores by services such as vaccinations or 24h pharmacy.",
+    "status": "Done",
+    "assignee": "dpenhallow",
+    "reporter": "ovale",
+    "epicKey": "PP-103",
+    "labels": [
+      "locator",
+      "search"
+    ],
+    "components": [
+      "Web",
+      "API"
+    ],
+    "created": "2025-05-30T12:41:00.000Z",
+    "resolved": "2025-07-04T18:54:00.000Z"
+  },
+  {
+    "key": "PP-118",
+    "type": "Story",
+    "summary": "Store locator usability study",
+    "description": "As a product team, we want five usability sessions on the locator. Findings recorded in the research wiki.",
+    "status": "Done",
+    "assignee": "kmoonfield",
+    "reporter": "ovale",
+    "epicKey": "PP-103",
+    "labels": [
+      "locator",
+      "research"
+    ],
+    "components": [
+      "Web"
+    ],
+    "created": "2025-06-26T10:46:00.000Z",
+    "resolved": "2025-07-10T10:46:00.000Z"
+  },
+  {
+    "key": "PP-119",
+    "type": "Story",
+    "summary": "Upload insurance card photo",
+    "description": "As a patient, I want to upload a photo of my insurance card so that I don't type the member number.",
+    "status": "Done",
+    "assignee": "kmoonfield",
+    "reporter": "ovale",
+    "epicKey": "PP-104",
+    "labels": [
+      "insurance",
+      "upload"
+    ],
+    "components": [
+      "Web",
+      "API"
+    ],
+    "created": "2025-06-27T08:41:00.000Z",
+    "resolved": "2025-07-24T17:31:00.000Z"
+  },
+  {
+    "key": "PP-120",
+    "type": "Story",
+    "summary": "Validate member number format",
+    "description": "As a pharmacist, I want member numbers validated per insurer format so that claims are not rejected.",
+    "status": "Done",
+    "assignee": "ofarrowdale",
+    "reporter": "ovale",
+    "epicKey": "PP-104",
+    "labels": [
+      "insurance",
+      "validation"
+    ],
+    "components": [
+      "API"
+    ],
+    "created": "2025-07-13T09:13:00.000Z",
+    "resolved": "2025-07-31T20:31:00.000Z"
+  },
+  {
+    "key": "PP-121",
+    "type": "Story",
+    "summary": "Show estimated copay at checkout",
+    "description": "As a patient, I want to see the estimated copay before I confirm the order.",
+    "status": "Done",
+    "assignee": "kmoonfield",
+    "reporter": "ovale",
+    "epicKey": "PP-104",
+    "labels": [
+      "insurance",
+      "checkout"
+    ],
+    "components": [
+      "Web",
+      "API"
+    ],
+    "created": "2025-07-19T11:56:00.000Z",
+    "resolved": "2025-08-28T18:53:00.000Z"
+  },
+  {
+    "key": "PP-122",
+    "type": "Story",
+    "summary": "Secondary insurance support",
+    "description": "As a patient with two plans, I want to add a secondary insurance card so that coordination of benefits applies.",
+    "status": "In Review",
+    "assignee": "btollister",
+    "reporter": "tbrightwater",
+    "epicKey": "PP-104",
+    "labels": [
+      "insurance"
+    ],
+    "components": [
+      "API",
+      "Web"
+    ],
+    "created": "2025-11-26T12:22:00.000Z",
+    "resolved": null
+  },
+  {
+    "key": "PP-123",
+    "type": "Story",
+    "summary": "Order status page",
+    "description": "As a patient, I want an order page showing each step from 'received' to 'delivered'.",
+    "status": "Done",
+    "assignee": "lashgrove",
+    "reporter": "ovale",
+    "epicKey": "PP-105",
+    "labels": [
+      "orders"
+    ],
+    "components": [
+      "Web",
+      "Notifications",
+      "API"
+    ],
+    "created": "2025-08-21T09:20:00.000Z",
+    "resolved": "2025-09-19T15:26:00.000Z"
+  },
+  {
+    "key": "PP-124",
+    "type": "Story",
+    "summary": "Delivery status e-mails",
+    "description": "As a patient, I want an e-mail when my order ships and when it is delivered.",
+    "status": "Done",
+    "assignee": "rhallowmere",
+    "reporter": "tbrightwater",
+    "epicKey": "PP-105",
+    "labels": [
+      "orders",
+      "email"
+    ],
+    "components": [
+      "Notifications",
+      "API"
+    ],
+    "created": "2025-08-28T14:15:00.000Z",
+    "resolved": "2025-10-03T13:37:00.000Z"
+  },
+  {
+    "key": "PP-125",
+    "type": "Story",
+    "summary": "Courier tracking webhook",
+    "description": "As the platform, we want to receive courier webhooks so that order status updates without polling.",
+    "status": "In Progress",
+    "assignee": "sglimmerton",
+    "reporter": "ovale",
+    "epicKey": "PP-105",
+    "labels": [
+      "orders",
+      "integration"
+    ],
+    "components": [
+      "Notifications",
+      "API"
+    ],
+    "created": "2025-12-17T16:17:00.000Z",
+    "resolved": null
+  },
+  {
+    "key": "PP-126",
+    "type": "Story",
+    "summary": "Reschedule delivery window",
+    "description": "As a patient, I want to change the delivery window after ordering.",
+    "status": "To Do",
+    "assignee": null,
+    "reporter": "ovale",
+    "epicKey": "PP-105",
+    "labels": [
+      "orders",
+      "delivery"
+    ],
+    "components": [
+      "Web",
+      "API"
+    ],
+    "created": "2025-09-25T15:48:00.000Z",
+    "resolved": null
+  },
+  {
+    "key": "PP-127",
+    "type": "Story",
+    "summary": "Caregiver access to a family member's account",
+    "description": "As a caregiver, I want delegated access to a family member's prescriptions with their consent.",
+    "status": "Done",
+    "assignee": "ofarrowdale",
+    "reporter": "tbrightwater",
+    "epicKey": "PP-106",
+    "labels": [
+      "account",
+      "permissions"
+    ],
+    "components": [
+      "API",
+      "Notifications",
+      "Web"
+    ],
+    "created": "2025-09-26T16:38:00.000Z",
+    "resolved": "2025-10-24T17:39:00.000Z"
+  },
+  {
+    "key": "PP-128",
+    "type": "Story",
+    "summary": "Keyboard navigation for the prescription list",
+    "description": "As a keyboard user, I want to reach every action on the prescription list without a mouse.",
+    "status": "In Progress",
+    "assignee": "kmoonfield",
+    "reporter": "ovale",
+    "epicKey": "PP-106",
+    "labels": [
+      "a11y"
+    ],
+    "components": [
+      "Web"
+    ],
+    "created": "2025-12-20T14:48:00.000Z",
+    "resolved": null
+  },
+  {
+    "key": "PP-129",
+    "type": "Story",
+    "summary": "Accessibility audit sign-off",
+    "description": "As a product team, we want the external accessibility audit signed off. Sign-off document attached to the issue.",
+    "status": "Done",
+    "assignee": "dpenhallow",
+    "reporter": "ovale",
+    "epicKey": "PP-106",
+    "labels": [
+      "a11y",
+      "compliance"
+    ],
+    "components": [
+      "Web"
+    ],
+    "created": "2025-10-19T14:30:00.000Z",
+    "resolved": "2025-10-30T14:30:00.000Z"
+  },
+  {
+    "key": "PP-130",
+    "type": "Story",
+    "summary": "High-contrast theme",
+    "description": "As a low-vision patient, I want a high-contrast theme that I can switch on from my profile.",
+    "status": "To Do",
+    "assignee": null,
+    "reporter": "tbrightwater",
+    "epicKey": "PP-106",
+    "labels": [
+      "a11y",
+      "theme"
+    ],
+    "components": [
+      "Web"
+    ],
+    "created": "2025-10-30T11:25:00.000Z",
+    "resolved": null
+  }
+]

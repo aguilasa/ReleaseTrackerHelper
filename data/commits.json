@@ -1,0 +1,1586 @@
+[
+  {
+    "sha": "1eba9c953c6f22a51637d633da0fea1f8f4959f4",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-01-15T04:02:00.000Z",
+    "message": "PP-107: clean up refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "d4f7409796fec24a8421d168a0b17aa078a8a12e",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-01-16T04:11:00.000Z",
+    "message": "PP-107: clean up refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "35e3c24502c54b5cac7abb1a65dfa1a050630367",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-01-17T04:18:00.000Z",
+    "message": "PP-107: handle empty state in refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "e2792114804bf9593e5dcebba35aa61df071c73d",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-01-18T17:22:00.000Z",
+    "message": "PP-107: refactor refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "f9003a7aabb48a1e749e39f0e98078e1377b1eff",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-01-20T13:02:00.000Z",
+    "message": "PP-107: fix edge case in refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "d09121ad972bbe36c59d1646b1dbc7fc1862ce02",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-01-22T04:16:00.000Z",
+    "message": "PP-107: implement refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "e0b17d3714d71f793d1c8b7bd51b1eaa2c436d4c",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-01-23T15:27:00.000Z",
+    "message": "PP-107: refactor refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "ebdd1fc0843e027f6424253e5358cf8213f12a37",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-01-25T12:35:00.000Z",
+    "message": "PP-107: add tests for refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "873cc737dfdd508cf73754531765b88e5aae0aeb",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-01-25T21:44:00.000Z",
+    "message": "PP-107: rename fields in refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "e9ba521d49a0abd133592847a3033a4cc0653e82",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-01-26T02:59:00.000Z",
+    "message": "PP-107: add refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "c20d538d4922f36cb6c11352e8c4e90f78c28af9",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-01-26T12:41:00.000Z",
+    "message": "PP-107: update docs for refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "38344cfdf3058a4a5093446f4ad396ddeab01983",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-01-28T07:21:00.000Z",
+    "message": "PP-107: fix edge case in refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "6301859e6a420dd10f640320de4505273d26df2a",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-01-28T21:31:00.000Z",
+    "message": "PP-107: update docs for refill request form",
+    "branch": "feature/PP-107-refill-request-form"
+  },
+  {
+    "sha": "31b472e1a266e900865201ca2817bdc6db6728a0",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-01-30T04:30:00.000Z",
+    "message": "chore(release): v1.0.0",
+    "branch": "main"
+  },
+  {
+    "sha": "9342b8100897bfe08927079f6de95516279b2c36",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-02-04T14:16:00.000Z",
+    "message": "PP-108: handle empty state in refill status timeline",
+    "branch": "feature/PP-108-refill-status-timeline"
+  },
+  {
+    "sha": "e4652db534cdae346627a96821b6654a89b8b989",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-02-05T14:51:00.000Z",
+    "message": "PP-108: add tests for refill status timeline",
+    "branch": "feature/PP-108-refill-status-timeline"
+  },
+  {
+    "sha": "a38c1a707d4a578e5c4a06a575f4548bd9cc6535",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-02-07T01:45:00.000Z",
+    "message": "PP-108: handle empty state in refill status timeline",
+    "branch": "feature/PP-108-refill-status-timeline"
+  },
+  {
+    "sha": "55490e86ed2b4c835ab0b5245567410734b3c11a",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-02-08T05:58:00.000Z",
+    "message": "PP-108: implement refill status timeline",
+    "branch": "feature/PP-108-refill-status-timeline"
+  },
+  {
+    "sha": "636f733300c5db4951d5dd2ef98ef9eaed39e647",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-02-08T23:30:00.000Z",
+    "message": "chore(release): v1.0.0",
+    "branch": "main"
+  },
+  {
+    "sha": "57ccc792026c95d58ce4e9cc9225cff0f38b67ba",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-02-09T20:01:00.000Z",
+    "message": "PP-108: add tests for refill status timeline",
+    "branch": "feature/PP-108-refill-status-timeline"
+  },
+  {
+    "sha": "e737b203f642187aa7bd49a8176a8992d6a656a0",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-02-10T17:15:00.000Z",
+    "message": "PP-108: clean up refill status timeline",
+    "branch": "feature/PP-108-refill-status-timeline"
+  },
+  {
+    "sha": "4804a97db68095513a919cc3b39413c8d36321df",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-02-12T07:30:00.000Z",
+    "message": "chore(release): v1.0.1",
+    "branch": "main"
+  },
+  {
+    "sha": "72b1c694c491f60bd7c6efed63317bb899cc0dc1",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-02-14T06:19:00.000Z",
+    "message": "PP-108: implement refill status timeline",
+    "branch": "feature/PP-108-refill-status-timeline"
+  },
+  {
+    "sha": "c4e5bc4ab77cb2cec303a53997742c0f125180c7",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-02-14T15:57:00.000Z",
+    "message": "PP-108: clean up refill status timeline",
+    "branch": "feature/PP-108-refill-status-timeline"
+  },
+  {
+    "sha": "d2d20acac9d73e2b42c66b94347a6e940a075dca",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-02-14T19:15:00.000Z",
+    "message": "PP-108: fix edge case in refill status timeline",
+    "branch": "feature/PP-108-refill-status-timeline"
+  },
+  {
+    "sha": "1218f36a6a23969d94901932eff8152e7f110a15",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-02-15T09:25:00.000Z",
+    "message": "PP-108: clean up refill status timeline",
+    "branch": "feature/PP-108-refill-status-timeline"
+  },
+  {
+    "sha": "7df418de5fba54c8b1dedd0b55b6139577927976",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-02-15T22:30:00.000Z",
+    "message": "chore(release): v1.0.0",
+    "branch": "main"
+  },
+  {
+    "sha": "e798ccfb08b995d34cb9d8c19d918b5e3af225d7",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-02-17T03:51:00.000Z",
+    "message": "run unit tests in parallel",
+    "branch": "chore/faster-tests"
+  },
+  {
+    "sha": "94db3a7f6bba6df204cedd89fb7dca41395c0244",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-02-18T04:36:00.000Z",
+    "message": "share test fixtures",
+    "branch": "chore/faster-tests"
+  },
+  {
+    "sha": "0054db7f03803f4315dc05ed586aa834c700b6f7",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-02-21T02:12:00.000Z",
+    "message": "PP-109: add tests for refill authorization check",
+    "branch": "feature/PP-109-refill-auth-check"
+  },
+  {
+    "sha": "86ff4bf58521654b19d4f080df9e69340584e60c",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-02-21T12:30:00.000Z",
+    "message": "chore(release): v1.1.0",
+    "branch": "main"
+  },
+  {
+    "sha": "e6af2c838c24c71c9e4bd7aca294922d30e99e07",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-02-22T06:20:00.000Z",
+    "message": "fix failing test",
+    "branch": "feature/PP-109-refill-auth-check"
+  },
+  {
+    "sha": "c07cfb496490263adf14de672b3007c37a41320e",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-02-22T21:17:00.000Z",
+    "message": "PP-109: clean up refill authorization check",
+    "branch": "feature/PP-109-refill-auth-check"
+  },
+  {
+    "sha": "949375d3328d94633a49851996f294425c50a6f5",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-02-23T03:11:00.000Z",
+    "message": "PP-109: add tests for refill authorization check",
+    "branch": "feature/PP-109-refill-auth-check"
+  },
+  {
+    "sha": "a14d1b6c52c7c6357e502a5d02fb88c9e4a1bf71",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-02-24T02:30:00.000Z",
+    "message": "address review comments",
+    "branch": "feature/PP-109-refill-auth-check"
+  },
+  {
+    "sha": "bbbfc2329ca93e78e28c89b9343d99f639e0d575",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-02-24T21:50:00.000Z",
+    "message": "PP-109: clean up refill authorization check",
+    "branch": "feature/PP-109-refill-auth-check"
+  },
+  {
+    "sha": "7d3a0c66889291e53defcd546c00917ab6b615bb",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-02-25T05:25:00.000Z",
+    "message": "PP-109: fix edge case in refill authorization check",
+    "branch": "feature/PP-109-refill-auth-check"
+  },
+  {
+    "sha": "61e06dc7a059fcdb7d9cc2f5c2144368dd75bc54",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-02-26T15:43:00.000Z",
+    "message": "PP-109: add refill authorization check",
+    "branch": "feature/PP-109-refill-auth-check"
+  },
+  {
+    "sha": "5a3780369d01c8c8eeb5096ae13874bafddd7e3d",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-02-28T20:34:00.000Z",
+    "message": "use node 20 in pipeline",
+    "branch": "chore/ci-node-upgrade"
+  },
+  {
+    "sha": "fe3429e8097c103776b2235248c6f7daf50284ef",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-03-01T20:40:00.000Z",
+    "message": "update engines field",
+    "branch": "chore/ci-node-upgrade"
+  },
+  {
+    "sha": "8f0698967eaad2d7203c3f48a38b0f60d55144b6",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-03-03T17:10:00.000Z",
+    "message": "PP-109: add refill authorization check",
+    "branch": "feature/PP-109-refill-auth-check"
+  },
+  {
+    "sha": "462a323033a04d702c1cb1de45275c9a46322a2b",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-03-06T07:33:00.000Z",
+    "message": "address review comments",
+    "branch": "feature/PP-109-refill-auth-check"
+  },
+  {
+    "sha": "bc0efe693e672c8b47878ac1f4b77853c866fc5f",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-03-08T16:30:00.000Z",
+    "message": "chore(release): v1.2.0",
+    "branch": "main"
+  },
+  {
+    "sha": "8426019f9e99b0f2abde28ac712c5e59578b58f5",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-03-14T08:39:00.000Z",
+    "message": "PP-111: add logging to refill reminder banner",
+    "branch": "feature/PP-111-refill-reminder-banner"
+  },
+  {
+    "sha": "a4cc576ea8bbb4256cbfd9db8c3c698ed1d5cb37",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-03-17T05:29:00.000Z",
+    "message": "PP-111: clean up refill reminder banner",
+    "branch": "feature/PP-111-refill-reminder-banner"
+  },
+  {
+    "sha": "7a0a42b315663ad36ace7833966a35bd7b54a412",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-03-18T16:35:00.000Z",
+    "message": "PP-111: rename fields in refill reminder banner",
+    "branch": "feature/PP-111-refill-reminder-banner"
+  },
+  {
+    "sha": "9d2a3d8fd9e18f678c1b7aa04e053e4c0e80a60c",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-03-18T18:40:00.000Z",
+    "message": "PP-111: add logging to refill reminder banner",
+    "branch": "feature/PP-111-refill-reminder-banner"
+  },
+  {
+    "sha": "3ef6e4ac8101a45bbd5234ae8c31b1f0cd5d743e",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-03-20T11:11:00.000Z",
+    "message": "PP-111: fix edge case in refill reminder banner",
+    "branch": "feature/PP-111-refill-reminder-banner"
+  },
+  {
+    "sha": "6b2f164bce4b50aa65ccf15be804f3a9eab56036",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-03-20T15:30:00.000Z",
+    "message": "chore(release): v1.2.1",
+    "branch": "main"
+  },
+  {
+    "sha": "25e6478824d130bcb782a1f8e18b566729b6bc75",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-03-20T17:18:00.000Z",
+    "message": "PP-111: add logging to refill reminder banner",
+    "branch": "feature/PP-111-refill-reminder-banner"
+  },
+  {
+    "sha": "51761b2a62e6d565fdaa19a16e375e6d961a97af",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-03-22T21:46:00.000Z",
+    "message": "PP-111: add logging to refill reminder banner",
+    "branch": "feature/PP-111-refill-reminder-banner"
+  },
+  {
+    "sha": "7a83b31353725cd8c6eba571662200352121eb57",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-03-24T12:54:00.000Z",
+    "message": "PP-111: add logging to refill reminder banner",
+    "branch": "feature/PP-111-refill-reminder-banner"
+  },
+  {
+    "sha": "e83d5404cd9a78358a66c430845df273511a1adb",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-03-31T04:49:00.000Z",
+    "message": "PP-112: rename fields in SMS reminders",
+    "branch": "feature/PP-112-sms-reminders"
+  },
+  {
+    "sha": "5c2be82d760f43676577c9ef9e94b159817be870",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-04-01T23:06:00.000Z",
+    "message": "PP-112: rename fields in SMS reminders",
+    "branch": "feature/PP-112-sms-reminders"
+  },
+  {
+    "sha": "b8ad1694dc7cb89879157b91ecffce0a5b7bd66b",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-04-02T05:24:00.000Z",
+    "message": "PP-112: update docs for SMS reminders",
+    "branch": "feature/PP-112-sms-reminders"
+  },
+  {
+    "sha": "bea8ec9e01c0c5201cd40726345e21c7057adfd5",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-04-03T12:26:00.000Z",
+    "message": "PP-112: fix edge case in SMS reminders",
+    "branch": "feature/PP-112-sms-reminders"
+  },
+  {
+    "sha": "c238c90da85f6bdc22c0c8deaa83ed4589cefb71",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-04-03T22:15:00.000Z",
+    "message": "PP-112: rename fields in SMS reminders",
+    "branch": "feature/PP-112-sms-reminders"
+  },
+  {
+    "sha": "e7d6ca6ed1cc1f8ee6a1c75288a1a0b086e45a4f",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-04-04T22:15:00.000Z",
+    "message": "PP-112: refactor SMS reminders",
+    "branch": "feature/PP-112-sms-reminders"
+  },
+  {
+    "sha": "48defda8c822708770413eba0266c725e8efb4c4",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-04-04T22:27:00.000Z",
+    "message": "describe retry env vars in README",
+    "branch": "docs/retry-settings"
+  },
+  {
+    "sha": "0c6f567e70e9917db338a9a9eb1cb6a0701bd7c7",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-04-05T22:30:00.000Z",
+    "message": "chore(release): v1.3.0",
+    "branch": "main"
+  },
+  {
+    "sha": "3a847d3dcd1139ba86a6cbe52d7f521375ac70a6",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-04-06T10:30:00.000Z",
+    "message": "chore(release): v1.0.1",
+    "branch": "main"
+  },
+  {
+    "sha": "7adcb57de5ef4a9bb669db20019d6ef13a2b50e1",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-04-08T12:43:00.000Z",
+    "message": "PP-112: update docs for SMS reminders",
+    "branch": "feature/PP-112-sms-reminders"
+  },
+  {
+    "sha": "61b3582d286f8c69ac4c85057851396c384e51c2",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-04-08T17:08:00.000Z",
+    "message": "PP-112: refactor SMS reminders",
+    "branch": "feature/PP-112-sms-reminders"
+  },
+  {
+    "sha": "659e6d85fd5edd544c8df0f55fb3d39490c8ce3d",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-04-09T07:30:00.000Z",
+    "message": "PP-112: fix edge case in SMS reminders",
+    "branch": "feature/PP-112-sms-reminders"
+  },
+  {
+    "sha": "c1f010e7a3a333074e9dee70bf53aaf8b52a04f2",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-04-09T15:30:00.000Z",
+    "message": "chore(release): v1.3.1",
+    "branch": "main"
+  },
+  {
+    "sha": "243dfbbac1529b84dc567ddb1ff4194fdcb323c2",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-04-09T15:35:00.000Z",
+    "message": "PP-112: fix edge case in SMS reminders",
+    "branch": "feature/PP-112-sms-reminders"
+  },
+  {
+    "sha": "7a207b663443a425af44ebdbbb6d17e5afe10808",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-04-18T08:39:00.000Z",
+    "message": "PP-113: clean up reminder preferences",
+    "branch": "feature/PP-113-reminder-preferences"
+  },
+  {
+    "sha": "3c6cb85a50c872c682c4aaa4efdc04ebbc778e53",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-04-19T00:48:00.000Z",
+    "message": "PP-113: handle empty state in reminder preferences",
+    "branch": "feature/PP-113-reminder-preferences"
+  },
+  {
+    "sha": "23ebf5b50a6396b8e0b043b6fd8efb6561e1fb37",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-04-20T08:47:00.000Z",
+    "message": "PP-113: handle empty state in reminder preferences",
+    "branch": "feature/PP-113-reminder-preferences"
+  },
+  {
+    "sha": "30258050aca717a2e382331d0d9bf8ea17609915",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-04-22T03:56:00.000Z",
+    "message": "PP-113: handle empty state in reminder preferences",
+    "branch": "feature/PP-113-reminder-preferences"
+  },
+  {
+    "sha": "6a7a1e4aae1fcf93eca2f78596dfc17e52677907",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-04-23T07:56:00.000Z",
+    "message": "PP-113: refactor reminder preferences",
+    "branch": "feature/PP-113-reminder-preferences"
+  },
+  {
+    "sha": "41a79112e2b32d6bcc3379a984978e6368244d6c",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-04-23T20:58:00.000Z",
+    "message": "PP-113: add tests for reminder preferences",
+    "branch": "feature/PP-113-reminder-preferences"
+  },
+  {
+    "sha": "943c0e2059d1653a1d1184f9aeae11cabf8ead6c",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-04-25T02:39:00.000Z",
+    "message": "PP-113: clean up reminder preferences",
+    "branch": "feature/PP-113-reminder-preferences"
+  },
+  {
+    "sha": "a0875d3c8546db639f12b9604ee925ca4ebace46",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-04-26T19:59:00.000Z",
+    "message": "PP-113: refactor reminder preferences",
+    "branch": "feature/PP-113-reminder-preferences"
+  },
+  {
+    "sha": "4f41c7199fc37e802e0beea3cf2a60e57b5dbfda",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-04-26T20:30:00.000Z",
+    "message": "chore(release): v1.0.2",
+    "branch": "main"
+  },
+  {
+    "sha": "9fbe8daf9c6fd4be8eca21a0ae57d37019ab8a3e",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-04-27T11:07:00.000Z",
+    "message": "PP-113: fix edge case in reminder preferences",
+    "branch": "feature/PP-113-reminder-preferences"
+  },
+  {
+    "sha": "ec1fcab58a7490e25b71a9d18711940b0abd2462",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-04-29T16:28:00.000Z",
+    "message": "PP-113: fix edge case in reminder preferences",
+    "branch": "feature/PP-113-reminder-preferences"
+  },
+  {
+    "sha": "2b013d3add912331aaae6d2df62a373b46fcb96b",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-05-01T11:30:00.000Z",
+    "message": "chore(release): v1.1.0",
+    "branch": "main"
+  },
+  {
+    "sha": "523b01668a8e4eae795b40e2bc82f1861d3ac61e",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-05-02T09:37:00.000Z",
+    "message": "PP-113: implement reminder preferences",
+    "branch": "feature/PP-113-reminder-preferences"
+  },
+  {
+    "sha": "e213f87de111cd34b6e00505d4c992975c11c854",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-05-03T07:31:00.000Z",
+    "message": "PP-113: add tests for reminder preferences",
+    "branch": "feature/PP-113-reminder-preferences"
+  },
+  {
+    "sha": "3ac7c86baa86a10419adb45fabdd40a3bdbad3e7",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-05-04T10:30:00.000Z",
+    "message": "chore(release): v1.4.0",
+    "branch": "main"
+  },
+  {
+    "sha": "edc6d8a45d46fdc29778fd0d2b0b0e285d86efe1",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-05-11T02:14:00.000Z",
+    "message": "PP-115: implement store search by postcode",
+    "branch": "feature/PP-115-store-search-postcode"
+  },
+  {
+    "sha": "911969e09a722e452da037062fc52e9819044723",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-05-12T01:52:00.000Z",
+    "message": "address review comments",
+    "branch": "feature/PP-115-store-search-postcode"
+  },
+  {
+    "sha": "8cf0f98e17647610f78dc9de5922b69d3962b7a1",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-05-13T10:45:00.000Z",
+    "message": "PP-115: rename fields in store search by postcode",
+    "branch": "feature/PP-115-store-search-postcode"
+  },
+  {
+    "sha": "3a71de2a827de6dfedf1c7c8d89e932a8a4760c7",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-05-14T02:30:00.000Z",
+    "message": "chore(release): v1.1.0",
+    "branch": "main"
+  },
+  {
+    "sha": "511afc075fff22acc11d2f74bae53a37e790fd28",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-05-14T18:19:00.000Z",
+    "message": "PP-115: clean up store search by postcode",
+    "branch": "feature/PP-115-store-search-postcode"
+  },
+  {
+    "sha": "6936383414acc46eb45126078aae4d0555f19801",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-05-17T18:43:00.000Z",
+    "message": "bump react-router and vitest",
+    "branch": "chore/bump-frontend-deps"
+  },
+  {
+    "sha": "6fb454ddca4cfe2e471bce379164d15000d17f06",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-05-18T19:17:00.000Z",
+    "message": "regenerate lockfile",
+    "branch": "chore/bump-frontend-deps"
+  },
+  {
+    "sha": "0d0907d81704d596cd1217f3e5ecceab416ce33c",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-05-22T04:18:00.000Z",
+    "message": "PP-115: fix edge case in store search by postcode",
+    "branch": "feature/PP-115-store-search-postcode"
+  },
+  {
+    "sha": "9517f4c4f182dd18f2db868afac08bc3e7c2bb6b",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-05-22T20:34:00.000Z",
+    "message": "update snapshot",
+    "branch": "feature/PP-115-store-search-postcode"
+  },
+  {
+    "sha": "c73f8ada52cbe2fc33385b34b73202d2a0480166",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-05-24T12:40:00.000Z",
+    "message": "fix failing test",
+    "branch": "feature/PP-115-store-search-postcode"
+  },
+  {
+    "sha": "0f295324626063eb3d675b17b4cc960a22c3cb10",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-05-28T23:30:00.000Z",
+    "message": "PP-116: fix edge case in store opening hours",
+    "branch": "feature/PP-116-store-opening-hours"
+  },
+  {
+    "sha": "a28fbce28b1b54846bd8424e8a4686cbaa089d3d",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-05-30T01:39:00.000Z",
+    "message": "update snapshot",
+    "branch": "feature/PP-116-store-opening-hours"
+  },
+  {
+    "sha": "3db1c2d952c15cc84741ac99740bf12f1edfd585",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-05-31T00:24:00.000Z",
+    "message": "PP-116: handle empty state in store opening hours",
+    "branch": "feature/PP-116-store-opening-hours"
+  },
+  {
+    "sha": "c50b4f4b993b9e0b10d941f46672f1b9c4446743",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-05-31T21:09:00.000Z",
+    "message": "PP-116: implement store opening hours",
+    "branch": "feature/PP-116-store-opening-hours"
+  },
+  {
+    "sha": "70cb88c52dd00a22da31edb9b8ae71f0e078e99c",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-06-02T04:30:00.000Z",
+    "message": "chore(release): v1.2.0",
+    "branch": "main"
+  },
+  {
+    "sha": "84f12a08d4949e3a060fadbba8f1799bcc28339b",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-06-02T14:32:00.000Z",
+    "message": "PP-116: update docs for store opening hours",
+    "branch": "feature/PP-116-store-opening-hours"
+  },
+  {
+    "sha": "5553e2848d58cb078ea61a2f3c4ea0641f37a9cc",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-06-02T18:51:00.000Z",
+    "message": "PP-116: clean up store opening hours",
+    "branch": "feature/PP-116-store-opening-hours"
+  },
+  {
+    "sha": "691d827c74938285f5f7ff9e5a4f8a5088918ba3",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-06-03T03:12:00.000Z",
+    "message": "PP-116: rename fields in store opening hours",
+    "branch": "feature/PP-116-store-opening-hours"
+  },
+  {
+    "sha": "f8740114f3f521ab3d50f2a110bf81a45bb8adaa",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-06-03T14:06:00.000Z",
+    "message": "fix lint",
+    "branch": "feature/PP-116-store-opening-hours"
+  },
+  {
+    "sha": "4ace44756dc8cef4d057d0fb394371cc7b2ef539",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-06-04T01:30:00.000Z",
+    "message": "chore(release): v1.2.0",
+    "branch": "main"
+  },
+  {
+    "sha": "8b49ab25db21c36ce5b4fc2a228b123709fcaf16",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-06-05T17:50:00.000Z",
+    "message": "PP-116: fix edge case in store opening hours",
+    "branch": "feature/PP-116-store-opening-hours"
+  },
+  {
+    "sha": "812237da411723a793319b655f22fc9044d360e2",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-06-06T12:00:00.000Z",
+    "message": "PP-116: implement store opening hours",
+    "branch": "feature/PP-116-store-opening-hours"
+  },
+  {
+    "sha": "8e979b3a24fa9b1d52d7c4f5e6e034b947770daf",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-06-08T06:36:00.000Z",
+    "message": "address review comments",
+    "branch": "feature/PP-116-store-opening-hours"
+  },
+  {
+    "sha": "6f57a3d2b353cf081f07d58a8f87e38a3d491cff",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-06-09T05:58:00.000Z",
+    "message": "PP-116: update docs for store opening hours",
+    "branch": "feature/PP-116-store-opening-hours"
+  },
+  {
+    "sha": "e4c9190dc8d83d8b65b9142b0d6c4c8da8383419",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-06-14T07:54:00.000Z",
+    "message": "PP-117: fix edge case in store service filters",
+    "branch": "feature/PP-117-store-service-filters"
+  },
+  {
+    "sha": "3c749e07cfa5639c12981d391f69606c48f52225",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-06-14T19:34:00.000Z",
+    "message": "PP-117: add logging to store service filters",
+    "branch": "feature/PP-117-store-service-filters"
+  },
+  {
+    "sha": "26b3585b5e21a875892ca8d864007ae63eaee1ff",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-06-15T05:47:00.000Z",
+    "message": "PP-117: add store service filters",
+    "branch": "feature/PP-117-store-service-filters"
+  },
+  {
+    "sha": "a194e0676a4bdb8834f0dda6621b74c64113c914",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-06-16T06:32:00.000Z",
+    "message": "PP-117: add logging to store service filters",
+    "branch": "feature/PP-117-store-service-filters"
+  },
+  {
+    "sha": "a5f7cfc846b7f54f9be58267205e05b30c375375",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-06-16T16:56:00.000Z",
+    "message": "fix lint",
+    "branch": "feature/PP-117-store-service-filters"
+  },
+  {
+    "sha": "6ae9c916277a23de75170a27e478e4fe88352cb5",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-06-17T06:39:00.000Z",
+    "message": "PP-117: add logging to store service filters",
+    "branch": "feature/PP-117-store-service-filters"
+  },
+  {
+    "sha": "37c27cc8f9634a503d56e83d0a55ebb2ed1d2b22",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-06-18T10:00:00.000Z",
+    "message": "fix lint",
+    "branch": "feature/PP-117-store-service-filters"
+  },
+  {
+    "sha": "05989383f199b4c44ac4dc92cf5b8a6e6af3ef12",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-06-21T11:57:00.000Z",
+    "message": "wait for spinner before asserting",
+    "branch": "fix/flaky-checkout-e2e"
+  },
+  {
+    "sha": "2f6a58ec84288b021fce73116cfafbd964374385",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-06-23T00:35:00.000Z",
+    "message": "raise e2e timeout on CI",
+    "branch": "fix/flaky-checkout-e2e"
+  },
+  {
+    "sha": "3558cab35f93007db1cc81f650e9f5d222e8aaa0",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-06-25T11:30:00.000Z",
+    "message": "chore(release): v1.2.1",
+    "branch": "main"
+  },
+  {
+    "sha": "72c2341ba6714fb6690654fdab19431606dfb08e",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-06-27T11:43:00.000Z",
+    "message": "PP-117: add tests for store service filters",
+    "branch": "feature/PP-117-store-service-filters"
+  },
+  {
+    "sha": "643e9e631eeb353fbcc7f204a3985195f2c44ca1",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-06-29T11:07:00.000Z",
+    "message": "PP-117: fix edge case in store service filters",
+    "branch": "feature/PP-117-store-service-filters"
+  },
+  {
+    "sha": "3163fc20ce03f0653287dc29e205bedd3a035ad8",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-06-30T11:13:00.000Z",
+    "message": "address review comments",
+    "branch": "feature/PP-117-store-service-filters"
+  },
+  {
+    "sha": "a9a47cfa9c35d0ed296992978e4f28fc3e574237",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-07-02T09:03:00.000Z",
+    "message": "update snapshot",
+    "branch": "feature/PP-117-store-service-filters"
+  },
+  {
+    "sha": "fef8c34b966ae82270a9b87195062be021dcc656",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-07-03T10:30:00.000Z",
+    "message": "chore(release): v1.3.0",
+    "branch": "main"
+  },
+  {
+    "sha": "9b01eaf6f575ed485fb4130d8f861670e15edf76",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-07-03T13:41:00.000Z",
+    "message": "PP-119: add logging to insurance card upload",
+    "branch": "feature/PP-119-insurance-card-upload"
+  },
+  {
+    "sha": "719df45f69f7b0a965c50f2b0c596f76c2697b42",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-07-04T16:58:00.000Z",
+    "message": "PP-119: add tests for insurance card upload",
+    "branch": "feature/PP-119-insurance-card-upload"
+  },
+  {
+    "sha": "abe45f676e455c934145c49ba7b230e6887ceb33",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-07-05T20:47:00.000Z",
+    "message": "PP-119: refactor insurance card upload",
+    "branch": "feature/PP-119-insurance-card-upload"
+  },
+  {
+    "sha": "607fb3f323479ee434ac233f868c0a1221362f2d",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-07-06T21:30:00.000Z",
+    "message": "chore(release): v1.2.2",
+    "branch": "main"
+  },
+  {
+    "sha": "ada737a150801c68eb71e4e1c556cfd22a68bfb7",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-07-09T12:27:00.000Z",
+    "message": "PP-119: add tests for insurance card upload",
+    "branch": "feature/PP-119-insurance-card-upload"
+  },
+  {
+    "sha": "42e3512cc2bd09b8b52173f2c87a11845d7b55f0",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-07-11T05:48:00.000Z",
+    "message": "PP-119: clean up insurance card upload",
+    "branch": "feature/PP-119-insurance-card-upload"
+  },
+  {
+    "sha": "a703d6c8a5ede50add81c14e314f4e7abdd758f7",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-07-15T05:59:00.000Z",
+    "message": "PP-119: handle empty state in insurance card upload",
+    "branch": "feature/PP-119-insurance-card-upload"
+  },
+  {
+    "sha": "ce0569724d8d790f2bac712b4c69b07e31d7f7df",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-07-15T21:28:00.000Z",
+    "message": "PP-119: fix edge case in insurance card upload",
+    "branch": "feature/PP-119-insurance-card-upload"
+  },
+  {
+    "sha": "e5ba43155b50e07c7efb75ddbe7f5eb35d259d20",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-07-20T19:50:00.000Z",
+    "message": "PP-119: fix edge case in insurance card upload",
+    "branch": "feature/PP-119-insurance-card-upload"
+  },
+  {
+    "sha": "642f27e36a29c7d20a4d02116be4b0247a2e539a",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-07-21T10:16:00.000Z",
+    "message": "PP-119: add logging to insurance card upload",
+    "branch": "feature/PP-119-insurance-card-upload"
+  },
+  {
+    "sha": "476ebc60eb2a370b460a39a4e63c0af295a8722d",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-07-21T14:07:00.000Z",
+    "message": "PP-120: implement member number validation",
+    "branch": "feature/PP-120-member-number-validation"
+  },
+  {
+    "sha": "5cb562e5ee8a3b393036ee79a503736824b02a4f",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-07-22T00:54:00.000Z",
+    "message": "PP-120: update docs for member number validation",
+    "branch": "feature/PP-120-member-number-validation"
+  },
+  {
+    "sha": "a78d9dfa68db0ce071aca73126b5c4a2cc33fd08",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-07-22T09:17:00.000Z",
+    "message": "PP-119: implement insurance card upload",
+    "branch": "feature/PP-119-insurance-card-upload"
+  },
+  {
+    "sha": "6b7e59c2174eed3ce5bd8337a500137bd3323ad1",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-07-22T10:04:00.000Z",
+    "message": "PP-120: refactor member number validation",
+    "branch": "feature/PP-120-member-number-validation"
+  },
+  {
+    "sha": "f19aa8324a4ccc4c7e7d185c0012098ce603b534",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-07-22T15:30:00.000Z",
+    "message": "chore(release): v1.4.0",
+    "branch": "main"
+  },
+  {
+    "sha": "7d1d92afdde38a1c03a7cbf4f23ace6a7fc51293",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-07-24T18:55:00.000Z",
+    "message": "enable no-floating-promises",
+    "branch": "chore/tidy-lint"
+  },
+  {
+    "sha": "b51632be80a57ef7ded8218c6ca115be53cc199f",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-07-27T00:11:00.000Z",
+    "message": "PP-120: implement member number validation",
+    "branch": "feature/PP-120-member-number-validation"
+  },
+  {
+    "sha": "ddc784cb639d86d3f77708e12f259bf23002b09e",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-07-27T01:25:00.000Z",
+    "message": "fix new lint errors",
+    "branch": "chore/tidy-lint"
+  },
+  {
+    "sha": "72451ba3ffd8bbecaf9040c6ff478fa363ffbdc5",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-07-27T21:25:00.000Z",
+    "message": "PP-120: rename fields in member number validation",
+    "branch": "feature/PP-120-member-number-validation"
+  },
+  {
+    "sha": "ec1556ac0f6f89ddbdaf1985af0e8834c4f69c10",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-07-28T19:48:00.000Z",
+    "message": "PP-120: fix edge case in member number validation",
+    "branch": "feature/PP-120-member-number-validation"
+  },
+  {
+    "sha": "bcc43cc0b79524ac8631970857a678905d46a6e4",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-07-29T09:00:00.000Z",
+    "message": "PP-120: add tests for member number validation",
+    "branch": "feature/PP-120-member-number-validation"
+  },
+  {
+    "sha": "b3f072b47faeab3c186401a0fec00b83ccd2a7c8",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-07-31T01:30:00.000Z",
+    "message": "chore(release): v2.0.0",
+    "branch": "main"
+  },
+  {
+    "sha": "b2c69746eaf23866ccf38ccd08bbcfbeb4306184",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-08-08T09:29:00.000Z",
+    "message": "PP-121: implement copay estimate",
+    "branch": "feature/PP-121-copay-estimate"
+  },
+  {
+    "sha": "1fe87eebb08ad00e3e88fde826b3656d67a6e9c7",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-08-08T16:02:00.000Z",
+    "message": "PP-121: add logging to copay estimate",
+    "branch": "feature/PP-121-copay-estimate"
+  },
+  {
+    "sha": "75bf6163756123968dacc157b053f242d12694ef",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-08-09T00:06:00.000Z",
+    "message": "PP-121: handle empty state in copay estimate",
+    "branch": "feature/PP-121-copay-estimate"
+  },
+  {
+    "sha": "a1c7993e1f63b8d8e69c421e4733cb8cadcfcdf6",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-08-09T11:17:00.000Z",
+    "message": "fix failing test",
+    "branch": "feature/PP-121-copay-estimate"
+  },
+  {
+    "sha": "698edadfa813d48f5c6c350a2229b255130ef8dc",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-08-10T13:30:00.000Z",
+    "message": "chore(release): v1.3.0",
+    "branch": "main"
+  },
+  {
+    "sha": "0741bc36744542593cfe27d2225b5a14f36eba29",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-08-11T03:14:00.000Z",
+    "message": "PP-121: fix edge case in copay estimate",
+    "branch": "feature/PP-121-copay-estimate"
+  },
+  {
+    "sha": "59a642a03490ac97a8872fdd643d798b91d916f4",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-08-12T02:26:00.000Z",
+    "message": "PP-121: handle empty state in copay estimate",
+    "branch": "feature/PP-121-copay-estimate"
+  },
+  {
+    "sha": "970f21896ec8fd03636fa3912b3d2715cf8e2cca",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-08-12T21:45:00.000Z",
+    "message": "update snapshot",
+    "branch": "feature/PP-121-copay-estimate"
+  },
+  {
+    "sha": "a8654fe1147ba1433c33ba896cbf494669e0f577",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-08-18T20:25:00.000Z",
+    "message": "PP-121: add tests for copay estimate",
+    "branch": "feature/PP-121-copay-estimate"
+  },
+  {
+    "sha": "09c24876cb2233020af07d476958d87984027b92",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-08-19T15:14:00.000Z",
+    "message": "PP-121: refactor copay estimate",
+    "branch": "feature/PP-121-copay-estimate"
+  },
+  {
+    "sha": "ff2828623c2addf8c4067f74a6cd065656b7207f",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-08-24T06:07:00.000Z",
+    "message": "PP-121: add tests for copay estimate",
+    "branch": "feature/PP-121-copay-estimate"
+  },
+  {
+    "sha": "3eafa777b7af83ef63cd3492cc3b8b8706318f3d",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-08-26T00:17:00.000Z",
+    "message": "PP-121: clean up copay estimate",
+    "branch": "feature/PP-121-copay-estimate"
+  },
+  {
+    "sha": "7221af6ec7fa4c32fdd2dfc2ef1fadb1ae302cda",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-08-28T15:30:00.000Z",
+    "message": "chore(release): v2.1.0",
+    "branch": "main"
+  },
+  {
+    "sha": "e2469d9f72a764926f2f4c7763d6461ffb3d37df",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-08-30T12:24:00.000Z",
+    "message": "PP-123: update docs for order status page",
+    "branch": "feature/PP-123-order-status-page"
+  },
+  {
+    "sha": "f44466bf2085753add1e50aeacb8f8c1872178c8",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-09-01T20:10:00.000Z",
+    "message": "PP-123: update docs for order status page",
+    "branch": "feature/PP-123-order-status-page"
+  },
+  {
+    "sha": "b97d351b756e045946a22975f15659e17f8aa3cd",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-09-04T16:30:00.000Z",
+    "message": "chore(release): v1.3.1",
+    "branch": "main"
+  },
+  {
+    "sha": "a90759b7f518c2abd97f039d2b6d1f5b505d8b6d",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-09-05T17:44:00.000Z",
+    "message": "PP-123: rename fields in order status page",
+    "branch": "feature/PP-123-order-status-page"
+  },
+  {
+    "sha": "3d9c69bc2843ff70553d07b36f9d6a3475a3a1e8",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-09-08T12:50:00.000Z",
+    "message": "PP-123: handle empty state in order status page",
+    "branch": "feature/PP-123-order-status-page"
+  },
+  {
+    "sha": "b52506a030898e03a82f2d4c04c7d181546fc3a9",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-09-10T13:30:00.000Z",
+    "message": "chore(release): v1.5.0",
+    "branch": "main"
+  },
+  {
+    "sha": "4154829fe29db1a30d96af5d2bb0551023091434",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-09-11T22:37:00.000Z",
+    "message": "PP-123: handle empty state in order status page",
+    "branch": "feature/PP-123-order-status-page"
+  },
+  {
+    "sha": "bc4bbdcbaf347ea8c3d32419cec64abb74180b49",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-09-12T05:39:00.000Z",
+    "message": "update snapshot",
+    "branch": "feature/PP-123-order-status-page"
+  },
+  {
+    "sha": "391f19833d7c7d2800109867875bdb9e208e4db7",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-09-15T23:49:00.000Z",
+    "message": "PP-123: fix edge case in order status page",
+    "branch": "feature/PP-123-order-status-page"
+  },
+  {
+    "sha": "f6582ade9bcf016efe9fb273625b4e1bc389781b",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-09-16T18:17:00.000Z",
+    "message": "PP-124: add tests for delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "1125ba4bbc3094d11bf2096d114c293e2afa83c6",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-09-17T04:50:00.000Z",
+    "message": "PP-123: add logging to order status page",
+    "branch": "feature/PP-123-order-status-page"
+  },
+  {
+    "sha": "e78513bd9d24f5560916ab6422e480c41a0481a4",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-09-17T09:50:00.000Z",
+    "message": "PP-124: rename fields in delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "7cbb21dc4812248d870fbe833338d5b7503761bd",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-09-17T21:07:00.000Z",
+    "message": "fix lint",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "9ab3d789c10719202916ce954cfb5327e0224b6e",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-09-18T08:46:00.000Z",
+    "message": "PP-124: fix edge case in delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "c18ffbefeccc83acd59a169cdd3f8f7ed11f57d8",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-09-20T00:54:00.000Z",
+    "message": "PP-124: refactor delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "7b028196299645f8434d887e60f3bc2ab8314e58",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-09-21T07:41:00.000Z",
+    "message": "PP-124: refactor delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "8545cd38e5af0898100619a3c68269e2c4888603",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-09-22T09:55:00.000Z",
+    "message": "PP-124: implement delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "9ef8e52fa38dd85058a8b19c13a31347adbbc53f",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-09-23T13:48:00.000Z",
+    "message": "PP-124: handle empty state in delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "5260d9623fa3683b8c1cb474fb4c5a7d16fc5f2b",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-09-23T17:50:00.000Z",
+    "message": "PP-124: add delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "34b42359dd4fb2b317bd143d65021faaff04441f",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-09-24T03:20:00.000Z",
+    "message": "PP-124: implement delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "e1e09ac21bef13981d50e7fe23f3332e41f64929",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-09-24T21:25:00.000Z",
+    "message": "PP-124: handle empty state in delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "7f302b9f3ca5974ff90545060c9fb01650d861c0",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-09-26T01:30:00.000Z",
+    "message": "chore(release): v1.6.0",
+    "branch": "main"
+  },
+  {
+    "sha": "a0a4d396a6de1d19fa8b7a9a2b2c04d5cc6ebfd0",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-09-27T08:45:00.000Z",
+    "message": "PP-124: add logging to delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "047656074fa2f5a3eab6c3906b2377fd2eaac2f4",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-09-28T21:22:00.000Z",
+    "message": "PP-124: rename fields in delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "008699ea708a929b8810202363911b2725b6fd7c",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-09-29T13:06:00.000Z",
+    "message": "PP-124: clean up delivery status e-mails",
+    "branch": "feature/PP-124-delivery-status-emails"
+  },
+  {
+    "sha": "966c56e056317a62cd91de47ee3d3ef8524fdeb2",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-10-01T08:30:00.000Z",
+    "message": "chore(release): v2.2.0",
+    "branch": "main"
+  },
+  {
+    "sha": "ac60d1e89212d8db1c27537b0ef539d65b6d4cd8",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-10-07T06:24:00.000Z",
+    "message": "PP-127: rename fields in caregiver access",
+    "branch": "feature/PP-127-caregiver-access"
+  },
+  {
+    "sha": "51bb3b0e563c7d7594881800d1b22172d473e657",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-10-08T04:00:00.000Z",
+    "message": "PP-127: update docs for caregiver access",
+    "branch": "feature/PP-127-caregiver-access"
+  },
+  {
+    "sha": "ada68781917cc091888a0dd13449f31bdbae2384",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-10-11T14:46:00.000Z",
+    "message": "PP-127: add caregiver access",
+    "branch": "feature/PP-127-caregiver-access"
+  },
+  {
+    "sha": "853ca48534b29639634fc1687c9663498e2e29a3",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-10-12T23:32:00.000Z",
+    "message": "PP-127: handle empty state in caregiver access",
+    "branch": "feature/PP-127-caregiver-access"
+  },
+  {
+    "sha": "da0b1f2a5506a114a90481bf71c7d4824414cd5d",
+    "repo": "notifications-service",
+    "author": "rhallowmere",
+    "date": "2025-10-14T08:30:00.000Z",
+    "message": "chore(release): v1.7.0",
+    "branch": "main"
+  },
+  {
+    "sha": "3d34110f04198ab7993a2210210072a7d2af487d",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-10-16T20:47:00.000Z",
+    "message": "PP-127: handle empty state in caregiver access",
+    "branch": "feature/PP-127-caregiver-access"
+  },
+  {
+    "sha": "d092d46b54c03488466223a0cb79d7f465f8a61e",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-10-18T05:38:00.000Z",
+    "message": "PP-127: update docs for caregiver access",
+    "branch": "feature/PP-127-caregiver-access"
+  },
+  {
+    "sha": "5fc5e631cc74a7f7767ca745d1856e88ccf25d13",
+    "repo": "portal-web",
+    "author": "dpenhallow",
+    "date": "2025-10-19T01:30:00.000Z",
+    "message": "chore(release): v1.3.2",
+    "branch": "main"
+  },
+  {
+    "sha": "0f7cb01c1c593cf0287a0197c00a5c5b5458ca23",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-10-19T02:12:00.000Z",
+    "message": "PP-127: implement caregiver access",
+    "branch": "feature/PP-127-caregiver-access"
+  },
+  {
+    "sha": "2132c362ae70f59936f044d107a8666a195a9bc2",
+    "repo": "portal-api",
+    "author": "ofarrowdale",
+    "date": "2025-10-22T11:27:00.000Z",
+    "message": "update snapshot",
+    "branch": "feature/PP-127-caregiver-access"
+  },
+  {
+    "sha": "7e8bfbaccead0321e2c5f54a5bb6639aaccb57cc",
+    "repo": "portal-api",
+    "author": "nquenby",
+    "date": "2025-10-23T22:30:00.000Z",
+    "message": "chore(release): v2.3.0",
+    "branch": "main"
+  },
+  {
+    "sha": "20a7dce6e89347c8c1661064f6e345af0304e710",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-12-16T01:44:00.000Z",
+    "message": "PP-122: rename fields in secondary insurance",
+    "branch": "feature/PP-122-secondary-insurance"
+  },
+  {
+    "sha": "2f0285bcee6f318b3291ba88ed92de2f1b7563bc",
+    "repo": "portal-api",
+    "author": "btollister",
+    "date": "2025-12-17T13:06:00.000Z",
+    "message": "fix failing test",
+    "branch": "feature/PP-122-secondary-insurance"
+  },
+  {
+    "sha": "d67f53bb238cd55aa13721532f93fcae66577175",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-12-21T23:21:00.000Z",
+    "message": "PP-125: implement courier tracking webhook",
+    "branch": "feature/PP-125-courier-webhook"
+  },
+  {
+    "sha": "ad19273ecee65d63bd38ec190194b2724c723d98",
+    "repo": "notifications-service",
+    "author": "sglimmerton",
+    "date": "2025-12-23T01:08:00.000Z",
+    "message": "PP-125: refactor courier tracking webhook",
+    "branch": "feature/PP-125-courier-webhook"
+  },
+  {
+    "sha": "32d8b4a4a3d1f188deb1d343a28b3583f9e40cbb",
+    "repo": "portal-web",
+    "author": "kmoonfield",
+    "date": "2025-12-26T06:43:00.000Z",
+    "message": "PP-128: handle empty state in keyboard navigation",
+    "branch": "feature/PP-128-keyboard-navigation"
+  },
+  {
+    "sha": "d057414b0e92f22be704ee3639c51e3b72506ac0",
+    "repo": "portal-web",
+    "author": "lashgrove",
+    "date": "2025-12-28T00:16:00.000Z",
+    "message": "PP-128: add tests for keyboard navigation",
+    "branch": "feature/PP-128-keyboard-navigation"
+  }
+]
