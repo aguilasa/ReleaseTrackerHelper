@@ -1,0 +1,114 @@
+{
+  "counts": {
+    "merged-pr-without-jira-key": 6,
+    "done-story-without-code": 3,
+    "merged-pr-not-in-release": 2,
+    "total": 11,
+    "info": 2
+  },
+  "gaps": [
+    {
+      "type": "merged-pr-without-jira-key",
+      "repo": "portal-web",
+      "pullRequest": 146,
+      "title": "Bump frontend dependencies",
+      "branch": "chore/bump-frontend-deps",
+      "mergedAt": "2025-05-19T18:21:00.000Z"
+    },
+    {
+      "type": "merged-pr-without-jira-key",
+      "repo": "portal-web",
+      "pullRequest": 149,
+      "title": "Fix flaky checkout e2e test",
+      "branch": "fix/flaky-checkout-e2e",
+      "mergedAt": "2025-06-24T16:05:00.000Z"
+    },
+    {
+      "type": "merged-pr-without-jira-key",
+      "repo": "portal-api",
+      "pullRequest": 78,
+      "title": "Upgrade Node runtime in CI",
+      "branch": "chore/ci-node-upgrade",
+      "mergedAt": "2025-03-02T16:46:00.000Z"
+    },
+    {
+      "type": "merged-pr-without-jira-key",
+      "repo": "portal-api",
+      "pullRequest": 91,
+      "title": "Tidy lint configuration",
+      "branch": "chore/tidy-lint",
+      "mergedAt": "2025-07-28T15:57:00.000Z"
+    },
+    {
+      "type": "merged-pr-without-jira-key",
+      "repo": "notifications-service",
+      "pullRequest": 20,
+      "title": "Speed up test suite",
+      "branch": "chore/faster-tests",
+      "mergedAt": "2025-02-20T11:08:00.000Z"
+    },
+    {
+      "type": "merged-pr-without-jira-key",
+      "repo": "notifications-service",
+      "pullRequest": 26,
+      "title": "Document retry settings",
+      "branch": "docs/retry-settings",
+      "mergedAt": "2025-04-08T15:47:00.000Z"
+    },
+    {
+      "type": "done-story-without-code",
+      "issue": "PP-110",
+      "title": "Refill FAQ copy review",
+      "epic": "PP-101",
+      "resolved": "2025-04-11T08:47:00.000Z"
+    },
+    {
+      "type": "done-story-without-code",
+      "issue": "PP-118",
+      "title": "Store locator usability study",
+      "epic": "PP-103",
+      "resolved": "2025-07-10T10:46:00.000Z"
+    },
+    {
+      "type": "done-story-without-code",
+      "issue": "PP-129",
+      "title": "Accessibility audit sign-off",
+      "epic": "PP-106",
+      "resolved": "2025-10-30T14:30:00.000Z"
+    },
+    {
+      "type": "merged-pr-not-in-release",
+      "repo": "portal-web",
+      "pullRequest": 153,
+      "title": "PP-121: Build page for copay estimate",
+      "mergedAt": "2025-08-21T13:14:00.000Z",
+      "issues": [
+        "PP-121"
+      ]
+    },
+    {
+      "type": "merged-pr-not-in-release",
+      "repo": "portal-api",
+      "pullRequest": 85,
+      "title": "PP-116: Add migration for store opening hours",
+      "mergedAt": "2025-06-09T20:20:00.000Z",
+      "issues": [
+        "PP-116"
+      ]
+    }
+  ],
+  "info": [
+    {
+      "type": "done-epic-without-code",
+      "issue": "PP-101",
+      "title": "Prescription refills",
+      "note": "Epics are tracked through their stories; code never references an epic key, so this is not a gap."
+    },
+    {
+      "type": "done-epic-without-code",
+      "issue": "PP-103",
+      "title": "Pharmacy store locator",
+      "note": "Epics are tracked through their stories; code never references an epic key, so this is not a gap."
+    }
+  ]
+}

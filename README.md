@@ -48,3 +48,47 @@ npm run check:data      # validates counts, references, dates and the gaps above
 ```
 
 The generator is deterministic: a fixed seed and a fixed start date (2025-01-06 UTC), no system clock, locale or time zone. Running it on any machine, day or `TZ` gives byte-identical files, so `git diff` stays empty after regenerating. `check:data` also fails if the gap lists in this README no longer match the data.
+
+## Feature index
+
+`npm run build:index` runs `scripts/build-index.ts`, which reads the six mock data files plus `data/overviews.json` and writes two files. The linking logic lives in `scripts/lib/linking.ts` and is covered by `npm test` (vitest). The build makes no network or LLM calls, reads no clock, locale or time zone, and keeps dates exactly as the UTC ISO strings in the data, so running it twice gives byte-identical files.
+
+| File | Contents |
+| --- | --- |
+| `data/features.json` | `{ "epics": [...] }`: every epic with its stories as feature records (epics themselves are not features). Each feature has `key`, `title`, `epic` {key, title}, `status`, `owner` (Jira assignee), `contributors`, `repos`, `pullRequests`, `commitCount`, `commits`, `firstActivity`, `lastActivity`, `releases`, `shippedIn` and `overview`. |
+| `data/gaps.json` | `counts`, `gaps` (each with a `type` and references to the PR or issue affected) and `info` entries. |
+| `data/overviews.json` | A 2-3 sentence plain-English overview per feature, keyed by Jira key. Written by hand (by the agent that built the index) from the Jira description, the PR titles and the release notes, and committed as data. |
+
+### Linking rules
+
+Every link in `features.json` carries a `linkedBy` list naming the rule(s) that produced it:
+
+- **Key extraction:** a Jira key is any match of `[A-Z]+-\d+`. Keys that are not in `jira.json` are ignored, and keys of epics never link to anything, so neither creates a feature.
+- `pr-title`, `pr-branch`, `commit-message` (on a PR): the story key appears in the PR title, in its branch name, or in the message of one of the PR's own commits. A PR links to every story key found in any of these.
+- `commit-message` (on a commit): the story key appears in the commit's own message, whether or not the commit belongs to a PR.
+- `via-pull-request` (on a commit): the commit belongs to a PR linked to the story. A commit that matches both ways is listed and counted once, with both rules.
+- `release-pr-list` (on a release): the release's `pullRequests` list contains one of the feature's PRs, matched by repo and PR number. Each release entry lists which of the feature's PRs it shipped.
+
+Derived fields:
+
+- `contributors`: commit authors (one per linked commit) and PR reviewers (one per linked PR they reviewed), ranked by `total`, ties broken by handle.
+- `firstActivity` / `lastActivity`: earliest and latest of the linked commit dates and the PRs' `createdAt` / `mergedAt`; `null` when the story has no code.
+- `shippedIn`: the earliest release by date (ties by repo) that lists any of the feature's PRs; `null` when none is released.
+- A story with no PR or commit still gets a record with empty lists, `commitCount` 0 and no activity dates.
+- Order is stable: epics and features by key number, PRs by repo (as in `repos.json`) then number, commits by date then sha, releases by date then repo.
+
+### Gap types
+
+- `merged-pr-without-jira-key`: a merged PR with no existing Jira key in its title, branch or any of its commits.
+- `done-story-without-code`: a Done story that no PR (title or branch) or commit mentions.
+- `merged-pr-not-in-release`: a merged PR that no release lists.
+
+Open PRs are never gaps. Done epics that no code mentions go to `info` as `done-epic-without-code`, because code references stories, not epics. With the committed mock data the report holds exactly the 11 gaps listed under "Intentional traceability gaps" and 2 info entries (`PP-101`, `PP-103`).
+
+### Adding or updating an overview
+
+1. Edit `data/overviews.json`: one entry per Jira story key, 2-3 sentences, each ending in `.`, `!` or `?`. Avoid abbreviations with a full stop followed by a space (they count as a sentence end), and use only the fictional names from `data/people.json`.
+2. Run `npm run build:index`. It stops with a message naming the key if a story has no overview, if an overview has fewer than 2 or more than 3 sentences, or if a key is not a story.
+3. Commit `data/overviews.json` together with the regenerated `data/features.json`.
+
+When the mock data is regenerated with new or renamed stories, add or remove the matching overviews the same way.
